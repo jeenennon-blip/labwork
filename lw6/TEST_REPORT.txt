@@ -1,0 +1,7 @@
+Headless Chromium run (Playwright), 23 Dec 2026
+PASS  Figures 1-4 tabs draw separate diagrams (checked by eye against your screenshots)
+PASS  Experiments 4.1-4.4 at RL = 100, 1k, 10k: no NaN/Infinity/undefined
+PASS  4.2 "Set Rv = Zin" gives vin/vgen = 0.500
+PASS  Pause, single step, run, stop, zoom in, reset
+PASS  Editing R1 updates the DC readings; no console errors
+NOT TESTED  Zoom out, V/div selectors, phone layout, other browsers, comparison with real lab measurements

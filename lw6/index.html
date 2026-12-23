@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LW6 Emitter Follower</title><link rel="stylesheet" href="style.css"></head><body>
+<header>LW6 Emitter follower lab</header>
+<main>
+<nav><h3>Figures</h3><div id="figs"></div><h3>Experiments</h3><div id="exps"></div></nav>
+<section><svg id="sch" viewBox="-20 0 760 300"></svg><p>Click a component to edit its value.</p></section>
+<aside><div id="params"></div><table id="meas"></table></aside>
+</main>
+<footer><div id="ctl"><button id="run">Run</button><button id="pause">Pause</button><button id="stop">Stop</button><button id="step">Single step</button><button id="reset">Reset</button>
+<label>Time/div <select id="tdiv"></select></label><label><select id="vch" hidden></select>CH1 V/div <select id="v1"></select></label><label>CH2 V/div <select id="v2"></select></label><button id="zin">Zoom in</button><button id="zout">Zoom out</button></div>
+<canvas id="scope" width="1000" height="320"></canvas><div id="read"></div><table id="cmp"></table><ul id="log"></ul></footer>
+<script src="simulation.js"></script><script src="circuit.js"></script><script src="script.js"></script></body></html>
